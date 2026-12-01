@@ -1246,5 +1246,17 @@
       "slug": "2026-11-30",
       "score": 15.0
     }
+  },
+  {
+    "product_id": "bom-xe-001",
+    "title": "Bị kẹt xe vì lốp mất hơi giữa đường? Đừng để một chút áp suất làm mất cả chuyến đi!",
+    "content_hash": "437b25f6d93337fb",
+    "angle": "daily_review",
+    "content_type": "long_review",
+    "timestamp": "2026-12-01T22:08:48.139399+07:00",
+    "extra": {
+      "slug": "2026-12-01",
+      "score": 15.0
+    }
   }
 ]
